@@ -1,0 +1,103 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:chicken": 1,
+      "minecraft:cow": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 7,
+      "minecraft:time_since_rest": 8794,
+      "minecraft:walk_one_cm": 61642,
+      "minecraft:leave_game": 5,
+      "minecraft:walk_under_water_one_cm": 2983,
+      "minecraft:mob_kills": 2,
+      "minecraft:damage_taken": 1812,
+      "minecraft:play_time": 37483,
+      "minecraft:damage_dealt": 408,
+      "minecraft:jump": 566,
+      "minecraft:time_since_death": 7051,
+      "minecraft:drop": 15,
+      "minecraft:sprint_one_cm": 69300,
+      "minecraft:fall_one_cm": 29481,
+      "minecraft:total_world_time": 37483,
+      "minecraft:swim_one_cm": 7308,
+      "minecraft:fly_one_cm": 79498,
+      "minecraft:walk_on_water_one_cm": 4201,
+      "minecraft:crouch_one_cm": 8919,
+      "minecraft:sneak_time": 4934,
+      "minecraft:deaths": 5
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 8,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:spruce_planks": 36,
+      "minecraft:stone_pickaxe": 1
+    },
+    "minecraft:killed_by": {
+      "minecraft:stray": 1
+    },
+    "minecraft:dropped": {
+      "minecraft:poppy": 1,
+      "minecraft:crafting_table": 1,
+      "minecraft:wheat_seeds": 1,
+      "minecraft:spruce_log": 2,
+      "minecraft:leaf_litter": 9,
+      "minecraft:dirt": 1
+    },
+    "minecraft:mined": {
+      "minecraft:powder_snow": 15,
+      "minecraft:dirt": 2,
+      "minecraft:spruce_log": 16,
+      "minecraft:birch_leaves": 1,
+      "minecraft:diorite": 10,
+      "minecraft:coal_ore": 34,
+      "minecraft:grass_block": 6,
+      "minecraft:spruce_leaves": 9,
+      "minecraft:short_grass": 12,
+      "minecraft:ice": 1,
+      "minecraft:fern": 2,
+      "minecraft:oak_leaves": 6,
+      "minecraft:kelp_plant": 1,
+      "minecraft:poppy": 1,
+      "minecraft:crafting_table": 4,
+      "minecraft:leaf_litter": 17,
+      "minecraft:oak_log": 19,
+      "minecraft:large_fern": 5,
+      "minecraft:iron_ore": 16,
+      "minecraft:stone": 35,
+      "minecraft:lapis_ore": 5
+    },
+    "minecraft:picked_up": {
+      "minecraft:diorite": 7,
+      "minecraft:dirt": 8,
+      "minecraft:cobblestone": 34,
+      "minecraft:poppy": 1,
+      "minecraft:feather": 2,
+      "minecraft:chicken": 1,
+      "minecraft:crafting_table": 5,
+      "minecraft:beef": 2,
+      "minecraft:rotten_flesh": 2,
+      "minecraft:raw_iron": 15,
+      "minecraft:spruce_log": 18,
+      "minecraft:leaf_litter": 23,
+      "minecraft:coal": 34,
+      "minecraft:oak_log": 19,
+      "minecraft:wheat_seeds": 2,
+      "minecraft:lapis_lazuli": 30
+    },
+    "minecraft:used": {
+      "minecraft:spruce_log": 2,
+      "minecraft:stone_axe": 30,
+      "minecraft:leaf_litter": 2,
+      "minecraft:chicken": 1,
+      "minecraft:crafting_table": 1,
+      "minecraft:beef": 1,
+      "minecraft:wooden_pickaxe": 13,
+      "minecraft:stone_pickaxe": 87,
+      "minecraft:dirt": 6,
+      "minecraft:cobblestone": 3
+    }
+  },
+  "DataVersion": 5023
+}

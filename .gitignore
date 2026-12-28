@@ -1,0 +1,22 @@
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*credentials*
+saved-refresh-tokens.json
+
+# Private player and network records
+ops.json
+whitelist.json
+usercache.json
+banned-players.json
+banned-ips.json
+
+# Regenerable runtime data
+.fabric/
+logs/
+debug/
+crash-reports/
+/world/session.lock

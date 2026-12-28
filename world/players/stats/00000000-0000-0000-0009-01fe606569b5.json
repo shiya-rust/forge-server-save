@@ -1,0 +1,80 @@
+{
+  "stats": {
+    "minecraft:mined": {
+      "minecraft:oak_leaves": 2,
+      "minecraft:spruce_planks": 4,
+      "minecraft:spruce_log": 4,
+      "minecraft:crafting_table": 3,
+      "minecraft:oak_log": 8,
+      "minecraft:coal_ore": 7,
+      "minecraft:stone": 32
+    },
+    "minecraft:picked_up": {
+      "minecraft:spruce_planks": 4,
+      "minecraft:spruce_log": 4,
+      "minecraft:coal": 7,
+      "minecraft:oak_log": 8,
+      "minecraft:cobblestone": 32,
+      "minecraft:spruce_boat": 1,
+      "minecraft:crafting_table": 3,
+      "minecraft:oak_sapling": 1
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 6,
+      "minecraft:time_since_rest": 17310,
+      "minecraft:walk_one_cm": 9546,
+      "minecraft:leave_game": 3,
+      "minecraft:walk_under_water_one_cm": 366,
+      "minecraft:mob_kills": 1,
+      "minecraft:damage_taken": 133,
+      "minecraft:boat_one_cm": 71055,
+      "minecraft:play_time": 17310,
+      "minecraft:damage_dealt": 200,
+      "minecraft:jump": 164,
+      "minecraft:time_since_death": 17310,
+      "minecraft:sprint_one_cm": 14714,
+      "minecraft:fall_one_cm": 6092,
+      "minecraft:total_world_time": 17310,
+      "minecraft:fly_one_cm": 21967,
+      "minecraft:walk_on_water_one_cm": 3457,
+      "minecraft:crouch_one_cm": 1100,
+      "minecraft:sneak_time": 340
+    },
+    "minecraft:crafted": {
+      "minecraft:stone_sword": 1,
+      "minecraft:stick": 24,
+      "minecraft:wooden_axe": 1,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:spruce_boat": 1,
+      "minecraft:stone_axe": 1,
+      "minecraft:oak_planks": 20,
+      "minecraft:wooden_sword": 1,
+      "minecraft:spruce_planks": 16,
+      "minecraft:stone_pickaxe": 1,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:used": {
+      "minecraft:stone_axe": 16,
+      "minecraft:netherite_helmet": 1,
+      "minecraft:diamond_helmet": 1,
+      "minecraft:spruce_boat": 2,
+      "minecraft:spruce_planks": 11,
+      "minecraft:wooden_pickaxe": 13,
+      "minecraft:diamond_leggings": 1,
+      "minecraft:oak_log": 1,
+      "minecraft:diamond_chestplate": 1,
+      "minecraft:wooden_axe": 1,
+      "minecraft:crafting_table": 3,
+      "minecraft:netherite_boots": 1,
+      "minecraft:netherite_leggings": 1,
+      "minecraft:netherite_chestplate": 1,
+      "minecraft:oak_sapling": 1,
+      "minecraft:stone_pickaxe": 26,
+      "minecraft:diamond_boots": 1
+    },
+    "minecraft:killed": {
+      "minecraft:creeper": 1
+    }
+  },
+  "DataVersion": 5023
+}

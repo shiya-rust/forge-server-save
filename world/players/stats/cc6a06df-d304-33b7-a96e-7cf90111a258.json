@@ -1,0 +1,52 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:leaf_litter": 3,
+      "minecraft:wooden_axe": 7,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:mined": {
+      "minecraft:gravel": 2,
+      "minecraft:tall_seagrass": 1,
+      "minecraft:spruce_log": 7,
+      "minecraft:oak_log": 5
+    },
+    "minecraft:dropped": {
+      "minecraft:leaf_litter": 5
+    },
+    "minecraft:crafted": {
+      "minecraft:stick": 8,
+      "minecraft:wooden_axe": 1,
+      "minecraft:oak_planks": 20,
+      "minecraft:crafting_table": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:spruce_log": 5,
+      "minecraft:leaf_litter": 8,
+      "minecraft:oak_log": 5,
+      "minecraft:gravel": 2
+    },
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 2,
+      "minecraft:time_since_rest": 3839,
+      "minecraft:walk_one_cm": 20301,
+      "minecraft:leave_game": 7,
+      "minecraft:walk_under_water_one_cm": 9165,
+      "minecraft:damage_taken": 255,
+      "minecraft:play_time": 11034,
+      "minecraft:jump": 38,
+      "minecraft:time_since_death": 3686,
+      "minecraft:drop": 5,
+      "minecraft:sprint_one_cm": 4648,
+      "minecraft:fall_one_cm": 600,
+      "minecraft:swim_one_cm": 65724,
+      "minecraft:total_world_time": 11034,
+      "minecraft:fly_one_cm": 1707,
+      "minecraft:walk_on_water_one_cm": 17570,
+      "minecraft:crouch_one_cm": 22,
+      "minecraft:sneak_time": 40,
+      "minecraft:deaths": 1
+    }
+  },
+  "DataVersion": 5023
+}

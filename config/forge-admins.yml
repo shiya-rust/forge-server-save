@@ -1,0 +1,16 @@
+# Fern admin grants are matched by Floodgate XUID, not by mutable usernames.
+admins:
+  "000901F1FACCA280":
+    name: "Yuanfreces"
+    operator: true
+    worldedit: true
+    class: HEALER
+    route: MYTHIC
+    level: 1000
+    skill-level: 25
+  000901feb585455e:
+    operator: true
+  000901f09066fe7f:
+    operator: true
+  000901f7bd8e3f06:
+    operator: true

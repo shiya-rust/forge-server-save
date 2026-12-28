@@ -1,0 +1,7 @@
+18442e2ad466d6ef41c37dbb4cb68495e6ca6658b1f1ee9be76143d155ef2c88  mods/fabric-api-0.165.0+26.3.jar
+515562419babdaad5718545272bb6b2b108e632dfa6a51233e6fdd9cf063774e  mods/fern-forge-solo-subseason-0.1.0-mc26.3.jar
+5770ed75d543289a9fa94e77bb3ef9d2d9da9a0e547c28ea400617e40d907c2a  config/forge-admins.yml
+ba9f91f42daaa509f6aabc975ff02fe3e2bc6cca653ab863c00c02a06c6a1b89  config/forge-buildings.yml
+3eefcc5b1cf627cf0085b915a58761d621d991ae7f28cf46de4c73fd168144e9  config/forge-solo-skills.yml
+7a6013830c1115aa4c088474a8fff31e068c2f9e5a2cf5c65cac8bd6be9644b9  config/forge-solo-visuals-server.properties
+b9ec56bf106e7d18cd49a18b21ec0495ba0ff45d7ba03882556ef2443e90f928  config/server.properties.example

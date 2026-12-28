@@ -1,0 +1,54 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 3,
+      "minecraft:time_since_rest": 7281,
+      "minecraft:walk_one_cm": 7936,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 174,
+      "minecraft:damage_dealt": 9,
+      "minecraft:boat_one_cm": 33775,
+      "minecraft:play_time": 7281,
+      "minecraft:jump": 48,
+      "minecraft:time_since_death": 7281,
+      "minecraft:sprint_one_cm": 6699,
+      "minecraft:fall_one_cm": 2225,
+      "minecraft:total_world_time": 7281,
+      "minecraft:fly_one_cm": 10015,
+      "minecraft:walk_on_water_one_cm": 1058,
+      "minecraft:crouch_one_cm": 38,
+      "minecraft:sneak_time": 87
+    },
+    "minecraft:mined": {
+      "minecraft:crafting_table": 1,
+      "minecraft:birch_log": 7,
+      "minecraft:leaf_litter": 2,
+      "minecraft:birch_leaves": 1,
+      "minecraft:sweet_berry_bush": 1,
+      "minecraft:birch_planks": 1
+    },
+    "minecraft:used": {
+      "minecraft:birch_planks": 2,
+      "minecraft:sweet_berries": 3,
+      "minecraft:leaf_litter": 3,
+      "minecraft:crafting_table": 2,
+      "minecraft:birch_boat": 1
+    },
+    "minecraft:crafted": {
+      "minecraft:birch_boat": 1,
+      "minecraft:stick": 8,
+      "minecraft:wooden_pickaxe": 1,
+      "minecraft:birch_planks": 28,
+      "minecraft:crafting_table": 1,
+      "minecraft:birch_trapdoor": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:sweet_berries": 5,
+      "minecraft:leaf_litter": 3,
+      "minecraft:birch_planks": 1,
+      "minecraft:birch_log": 7,
+      "minecraft:crafting_table": 1
+    }
+  },
+  "DataVersion": 5023
+}
